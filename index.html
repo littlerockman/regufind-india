@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReguFind India — Verified ISO, BIS, FSSAI & Export Compliance Consultants (2026)</title>
+  <meta name="description" content="Compare 25+ vetted ISO 9001/27001, BIS, FSSAI, SOC 2, and IEC export compliance consultants across Mumbai, Delhi NCR, Bengaluru, Chennai, Hyderabad, Pune & Ahmedabad." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Top Vendor Claim Bar -->
+  <div class="bg-slate-900 text-slate-200 text-xs sm:text-sm py-2 px-4 text-center">
+    Are you an ISO, BIS, FSSAI, or Regulatory Consultant? 
+    <button onclick="openModal('vendor')" class="underline font-semibold text-amber-400 hover:text-amber-300 ml-1">
+      Claim your free listing or upgrade to Verified Featured &rarr;
+    </button>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center">R</div>
+        <span class="font-bold text-xl tracking-tight text-slate-900">ReguFind <span class="text-indigo-600">India</span></span>
+      </div>
+      <nav class="flex items-center gap-4 text-sm font-medium">
+        <a href="#directory" class="text-slate-600 hover:text-indigo-600">Directory</a>
+        <a href="#toolkit" class="text-slate-600 hover:text-indigo-600">Buyer Toolkit (₹999)</a>
+        <button onclick="openModal('quote')" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition">
+          Get 3 Free Quotes
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-white border-b border-slate-200 py-12 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="inline-block bg-indigo-50 text-indigo-700 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+        Updated for 2026 Regulatory Standards &bull; Zero Spam Guarantee
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">
+        Find Vetted ISO, BIS, FSSAI &amp; Export Compliance Consultants in India
+      </h1>
+      <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+        Compare verified certification agencies by city and regulatory standard, or request custom quotes from up to 3 pre-screened firms in 24 hours.
+      </p>
+
+      <!-- Search & Filter Controls -->
+      <div id="directory" class="bg-slate-100 p-3 rounded-xl border border-slate-200 grid grid-cols-1 sm:grid-cols-4 gap-3 text-left">
+        <div class="sm:col-span-2">
+          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Search Standard or Firm</label>
+          <input id="searchInput" type="text" placeholder="e.g., ISO 27001, BIS CRS, FSSAI, IEC, SOC 2..."
+            class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">City / Hub</label>
+          <select id="cityFilter" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="All">All Cities (Pan-India)</option>
+            <option value="Delhi NCR">Delhi NCR</option>
+            <option value="Mumbai">Mumbai / Navi Mumbai</option>
+            <option value="Bengaluru">Bengaluru</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Pune">Pune</option>
+            <option value="Ahmedabad">Ahmedabad</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Compliance Track</label>
+          <select id="categoryFilter" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="All">All Categories</option>
+            <option value="ISO & Quality">ISO &amp; Quality Systems</option>
+            <option value="BIS & Product">BIS, ISI &amp; Product Cert</option>
+            <option value="FSSAI & Food">FSSAI &amp; Food Safety</option>
+            <option value="InfoSec & SOC 2">InfoSec, SOC 2 &amp; DPDP</option>
+            <option value="Export & Legal">Export (IEC) &amp; Regulatory</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Directory Results -->
+  <main class="max-w-6xl mx-auto px-4 py-10">
+    <div class="flex flex-wrap items-center justify-between mb-6 gap-2">
+      <p class="text-sm text-slate-600">Showing <span id="resultCount" class="font-bold text-slate-900">25</span> compliance consultancies</p>
+      <button onclick="resetFilters()" class="text-xs text-indigo-600 hover:underline font-medium">Reset Filters</button>
+    </div>
+
+    <div id="vendorGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Cards populated automatically by JS -->
+    </div>
+  </main>
+
+  <!-- Digital Product / Buyer Toolkit Upsell -->
+  <section id="toolkit" class="bg-indigo-950 text-white py-14 px-4 mt-10">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+      <div class="md:col-span-2">
+        <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Instant Digital Download (PDF + Excel)</span>
+        <h2 class="text-2xl sm:text-3xl font-bold mt-1 mb-3">2026 India Compliance Cost &amp; Vendor Vetting Toolkit</h2>
+        <p class="text-indigo-200 text-sm sm:text-base mb-4">
+          Avoid overpaying consultants or falling for non-accredited certificates. Get our editable Excel RFQ comparison sheet, 25-point consultant audit scorecard, and 2026 fee &amp; timeline benchmarks for ISO, BIS, FSSAI, and IEC.
+        </p>
+        <ul class="text-sm text-indigo-100 space-y-1.5">
+          <li>&#10003; Realistic government vs. consultant fee breakdown (INR)</li>
+          <li>&#10003; Red-flag checklist to spot fake/non-IAF ISO certificates</li>
+          <li>&#10003; Copy-paste Scope of Work (SOW) &amp; NDA templates</li>
+        </ul>
+      </div>
+      <div class="bg-white text-slate-900 p-6 rounded-2xl shadow-lg text-center">
+        <p class="text-xs uppercase font-bold text-slate-400">One-Time Purchase</p>
+        <p class="text-4xl font-extrabold text-slate-900 my-2">₹999 <span class="text-sm font-normal text-slate-500">/ $19</span></p>
+        <p class="text-xs text-slate-500 mb-5">Instant email &amp; file delivery after checkout</p>
+        <!-- Replace href with your Razorpay Payment Page or Dodo Payments link -->
+        <a href="https://rzp.io/l/your-toolkit-link" target="_blank" rel="noopener"
+           class="block w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-4 rounded-xl transition">
+          Download Toolkit Now &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 text-xs py-8 px-4 text-center">
+    <p class="max-w-3xl mx-auto mb-2">
+      ReguFind India is an independent B2B directory and is not affiliated with BIS, FSSAI, DGFT, or ISO. Verify consultant credentials prior to engagement.
+    </p>
+    <p>&copy; 2026 ReguFind India. All rights reserved.</p>
+  </footer>
+
+  <!-- Interactive Quote / Vendor Claim Modal -->
+  <div id="actionModal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl relative">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-xl font-bold">&times;</button>
+      <h3 id="modalTitle" class="text-xl font-bold text-slate-900 mb-2">Get 3 Vetted Compliance Quotes</h3>
+      <p id="modalSubtitle" class="text-xs text-slate-500 mb-4">Tell us what certification you need. We route your request to up to 3 relevant specialists.</p>
+
+      <!-- Replace action or submit handler with your Tally.so / Formspree / Google Form endpoint -->
+      <form onsubmit="handleFormSubmit(event)" class="space-y-3">
+        <input type="hidden" id="formType" value="quote" />
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name &amp; Company</label>
+          <input required type="text" id="leadName" placeholder="e.g., Arjun Mehta, Apex Foods Pvt Ltd"
+            class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Work Email</label>
+          <input required type="email" id="leadEmail" placeholder="arjun@company.com"
+            class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">City &amp; Requirement</label>
+          <textarea required id="leadDetails" rows="3" placeholder="e.g., Need Central FSSAI + IEC export registration in Chennai within 30 days"
+            class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-lg text-sm">
+          Submit Request &rarr;
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // 25 Verified Indian Compliance & Certification Consultants
+    const vendors = [
+      { name: "Lakshy Management Consultant Pvt. Ltd.", city: "Mumbai", category: "ISO & Quality", featured: true, standards: ["ISO 9001", "ISO 27001", "ISO 14001", "ESG & GRC"], summary: "Pan-India ISO, GRC, and ESG implementation consultancy with audit readiness support.", url: "https://www.lakshy.com" },
+      { name: "UMSPCS (UMS Product Compliance Services)", city: "Delhi NCR", category: "BIS & Product", featured: true, standards: ["BIS ISI", "BIS CRS", "FMCS", "WPC", "FSSAI"], summary: "Product certification and lab testing coordination across Noida, Mumbai, Pune & Bengaluru.", url: "https://umspcs.in" },
+      { name: "ISECURION Technology & Consulting", city: "Bengaluru", category: "InfoSec & SOC 2", featured: true, standards: ["ISO 27001", "SOC 2", "DPDP Act", "CERT-In"], summary: "Virtual CISO advisory, information security audits, and regulatory compliance for SaaS & FinTech.", url: "https://isecurion.com" },
+      { name: "Sai Standards Services (SSS)", city: "Chennai", category: "ISO & Quality", featured: false, standards: ["ISO 9001", "ISO 27001", "IATF 16949", "CMMI"], summary: "Specialized quality, automotive, medical device, and IT security certification consultants.", url: "https://www.saistandardsservices.com" },
+      { name: "ASC Group", city: "Delhi NCR", category: "BIS & Product", featured: false, standards: ["BIS Certification", "EPR", "Legal Metrology", "Regulatory"], summary: "End-to-end BIS licensing, EPR authorization, and corporate regulatory advisory.", url: "https://www.ascgroup.in" },
+      { name: "PSR Compliance", city: "Delhi NCR", category: "BIS & Product", featured: false, standards: ["BIS ISI", "FMCS", "FSSAI", "CDSCO", "IEC"], summary: "Product certification, food licensing, and import-export compliance across major Indian metros.", url: "https://www.psrcompliance.com" },
+      { name: "Brand Liaison India Pvt. Ltd.", city: "Delhi NCR", category: "BIS & Product", featured: false, standards: ["BIS ISI", "BIS CRS", "FMCS", "WPC-ETA", "BEE"], summary: "Indian regulatory approvals and Authorized Indian Representative (AIR) services.", url: "https://www.bl-india.com" },
+      { name: "Standphill India", city: "Bengaluru", category: "BIS & Product", featured: false, standards: ["BIS ISI", "CRS", "EPR", "CE Marking", "RoHS"], summary: "Technical documentation, lab testing coordination, and BIS/export product compliance.", url: "https://www.standphillindia.in" },
+      { name: "Quality Consultants", city: "Mumbai", category: "ISO & Quality", featured: false, standards: ["ISO 9001", "ISO 14001", "IATF 16949", "ISO 22000"], summary: "Management system documentation, internal auditing, and CE marking facilitation.", url: "https://www.isocertificationconsultants.co.in" },
+      { name: "ISO Certification Consultants", city: "Mumbai", category: "ISO & Quality", featured: false, standards: ["ISO 9001", "ISO 17025 NABL", "ISO 45001", "HACCP"], summary: "Gap analysis, SOP design, and NABL/ISO implementation for manufacturing and labs.", url: "https://www.iso-consultants.com" },
+      { name: "AP Assessment and Certifications (APAAC)", city: "Hyderabad", category: "ISO & Quality", featured: false, standards: ["ISO 9001", "ISO 14001", "ISO 45001", "ISO 22000"], summary: "Management system consulting, training, and surveillance audit preparation in Hyderabad.", url: "https://www.apaac.in" },
+      { name: "Welcome Consultancy", city: "Mumbai", category: "FSSAI & Food", featured: false, standards: ["Central FSSAI", "Food Import/Export", "EXIM"], summary: "Dedicated Central FSSAI licensing and customs food clearance support for importers/exporters.", url: "https://welcomeconsultancy.in" },
+      { name: "Perfection Consulting India", city: "Delhi NCR", category: "FSSAI & Food", featured: false, standards: ["FSSAI Registration", "DGFT IEC", "Export Licensing"], summary: "Online FSSAI licensing and Import-Export Code (IEC) filing for food businesses.", url: "https://perfectionconsultingindia.com" },
+      { name: "Velco Legal India", city: "Delhi NCR", category: "Export & Legal", featured: false, standards: ["FSSAI", "APEDA", "EIC Certificate", "Food Export"], summary: "Regulatory documentation and export inspection compliance for Indian food exporters.", url: "https://velcolegalindia.com" },
+      { name: "LexComply (RSJ Lexsys Pvt. Ltd.)", city: "Delhi NCR", category: "Export & Legal", featured: false, standards: ["FSSAI", "Factory License", "EPR", "Legal Metrology", "IEC"], summary: "Corporate statutory compliance management, trade licensing, and regulatory filings.", url: "https://lexcomply.com" },
+      { name: "Veave Technologies", city: "Chennai", category: "ISO & Quality", featured: false, standards: ["ISO 9001", "ISO 27001", "ISO 13485", "GDPR", "CMMI"], summary: "Multi-standard quality, healthcare, and data privacy certification consulting.", url: "https://www.veave.in" },
+      { name: "Inzinc Consulting India Pvt. Ltd.", city: "Bengaluru", category: "ISO & Quality", featured: false, standards: ["ISO 9001 QMS", "Internal Audits", "Process SOPs"], summary: "Quality management system implementation and transition consulting for SMEs.", url: "https://www.inzinc.in" },
+      { name: "Seven Step Consulting", city: "Delhi NCR", category: "ISO & Quality", featured: false, standards: ["ISO 9001", "Risk & Assurance", "Internal Audit"], summary: "Structured QMS policy frameworks, internal audit execution, and certification readiness.", url: "https://www.sevenstepconsulting.com" },
+      { name: "RegisCorp", city: "Delhi NCR", category: "BIS & Product", featured: false, standards: ["BIS Registration", "FSSAI License", "Product Compliance"], summary: "Applicability reviews, scope definition, and regulatory registration filings.", url: "https://www.regiscorp.co.in" },
+      { name: "TechnoSysCon", city: "Pune", category: "ISO & Quality", featured: false, standards: ["ISO 9001", "IATF 16949", "AS 9100", "CE Marking"], summary: "Automotive, aerospace, and engineering management system consulting in Pune.", url: "https://technosyscon.com" },
+      { name: "Samrat Associates", city: "Ahmedabad", category: "FSSAI & Food", featured: false, standards: ["ISO 22000", "BRC Packaging", "HACCP", "ISO 9001"], summary: "Food safety management systems, packaging compliance, and lean manufacturing audits.", url: "https://iso-consultants-india.com" },
+      { name: "TopCertifier", city: "Ahmedabad", category: "InfoSec & SOC 2", featured: false, standards: ["ISO 27001", "SOC 2", "GDPR", "HIPAA", "ISO 9001"], summary: "International information security, healthcare privacy, and quality audit consulting.", url: "https://www.iso-certification-ahmedabad.in" },
+      { name: "Foodyaari", city: "Chennai", category: "FSSAI & Food", featured: false, standards: ["FSSAI FoSCoS", "State & Central License", "Label Audit"], summary: "End-to-end FSSAI classification, FoSCoS filing, and Schedule 4 inspection readiness.", url: "https://foodyaari.in" },
+      { name: "Ecfile", city: "Chennai", category: "Export & Legal", featured: false, standards: ["FSSAI", "IEC Registration", "Factory License", "GST"], summary: "Business registration, food licensing, and import-export filings across South India.", url: "https://www.ecfile.in" },
+      { name: "Legal Hub India", city: "Chennai", category: "Export & Legal", featured: false, standards: ["FSSAI", "IEC Code", "ISO", "Trademark"], summary: "Startup licensing, export code registration, and intellectual property compliance.", url: "https://www.legalhubindia.com" }
+    ];
+
+    const grid = document.getElementById("vendorGrid");
+    const searchInput = document.getElementById("searchInput");
+    const cityFilter = document.getElementById("cityFilter");
+    const categoryFilter = document.getElementById("categoryFilter");
+    const resultCount = document.getElementById("resultCount");
+
+    function renderVendors() {
+      const q = searchInput.value.toLowerCase().trim();
+      const city = cityFilter.value;
+      const cat = categoryFilter.value;
+
+      const filtered = vendors
+        .filter(v => {
+          const matchesCity = city === "All" || v.city === city;
+          const matchesCat = cat === "All" || v.category === cat;
+          const matchesQuery = !q ||
+            v.name.toLowerCase().includes(q) ||
+            v.summary.toLowerCase().includes(q) ||
+            v.city.toLowerCase().includes(q) ||
+            v.standards.some(s => s.toLowerCase().includes(q));
+          return matchesCity && matchesCat && matchesQuery;
+        })
+        .sort((a, b) => Number(b.featured) - Number(a.featured));
+
+      resultCount.textContent = filtered.length;
+      grid.innerHTML = filtered.map(v => `
+        <div class="bg-white rounded-xl border ${v.featured ? 'border-amber-400 ring-1 ring-amber-300' : 'border-slate-200'} p-5 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded bg-slate-100 text-slate-700">${v.city}</span>
+              ${v.featured
+                ? '<span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">&#9733; Verified Featured</span>'
+                : '<span class="text-xs text-slate-400">Listed Profile</span>'}
+            </div>
+            <h2 class="font-bold text-lg text-slate-900 leading-snug mb-2">${v.name}</h2>
+            <p class="text-xs text-slate-600 mb-4 leading-relaxed">${v.summary}</p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              ${v.standards.map(s => `<span class="text-[11px] font-medium bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded">${s}</span>`).join("")}
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+            <a href="${v.url}" target="_blank" rel="noopener nofollow" class="text-xs font-semibold text-slate-600 hover:text-indigo-600">
+              Visit Website &nearr;
+            </a>
+            <button onclick="openModal('quote', '${v.name.replace(/'/g, "\\'")}')"
+              class="text-xs font-semibold bg-indigo-50 hover:bg-indigo-600 text-indigo-700 hover:text-white px-3 py-1.5 rounded-lg transition">
+              Request Quote
+            </button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function resetFilters() {
+      searchInput.value = "";
+      cityFilter.value = "All";
+      categoryFilter.value = "All";
+      renderVendors();
+    }
+
+    function openModal(type, vendorName = "") {
+      const modal = document.getElementById("actionModal");
+      const title = document.getElementById("modalTitle");
+      const subtitle = document.getElementById("modalSubtitle");
+      const details = document.getElementById("leadDetails");
+      document.getElementById("formType").value = type;
+
+      if (type === "vendor") {
+        title.textContent = "Claim or Feature Your Consultancy";
+        subtitle.textContent = "Verify your free profile or apply for a top Verified Featured slot (₹3,999/mo).";
+        details.value = "We would like to claim/upgrade our consultancy listing on ReguFind India.";
+      } else {
+        title.textContent = vendorName ? `Request Quote: ${vendorName}` : "Get 3 Vetted Compliance Quotes";
+        subtitle.textContent = "Share your certification need and city. Zero spam—routed only to matched specialists.";
+        details.value = vendorName ? `Interested in a quote from ${vendorName} for: ` : "";
+      }
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeModal() {
+      const modal = document.getElementById("actionModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const type = document.getElementById("formType").value;
+      const name = document.getElementById("leadName").value;
+      const email = document.getElementById("leadEmail").value;
+      const details = document.getElementById("leadDetails").value;
+      // Zero-backend fallback: opens pre-filled email to your business address
+      const subject = encodeURIComponent(`[ReguFind ${type.toUpperCase()}] Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name/Company: ${name}\nEmail: ${email}\n\nDetails:\n${details}`);
+      window.location.href = `mailto:hello@regufind.in?subject=${subject}&body=${body}`;
+      closeModal();
+    }
+
+    searchInput.addEventListener("input", renderVendors);
+    cityFilter.addEventListener("change", renderVendors);
+    categoryFilter.addEventListener("change", renderVendors);
+    renderVendors();
+  </script>
+</body>
+</html>
